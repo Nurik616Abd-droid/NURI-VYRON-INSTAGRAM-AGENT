@@ -21,7 +21,7 @@ Last updated: 2026-12-11
 - Repository directory contents were checked through GitHub.
 
 ## Not verified / not done
-- The GitHub Actions validation workflow has been added; its successful run has not yet been verified.
+- GitHub Actions documentation validation completed successfully (latest checked runs: success).
 - No Instagram account connection or live publishing permission was verified.
 - No niche, audience, language, visual identity, cadence, or KPI has been approved in project records.
 - No new Instagram post was created or published as part of this work.
