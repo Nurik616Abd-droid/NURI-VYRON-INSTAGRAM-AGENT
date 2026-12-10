@@ -1,6 +1,6 @@
 # NURI VYRON — Project Status
 
-Last updated: 2026-12-11 — production QA update
+Last updated: 2026-12-11 — growth marketing framework added
 
 ## Eight-stage roadmap
 | Stage | Scope | Status |
@@ -11,7 +11,7 @@ Last updated: 2026-12-11 — production QA update
 | 4. Content system | Formats, skills, pilot calendar, production briefs | Russian-language 14-day pilot plan drafted (4 Reels, 2 carousels, supporting Stories, measurement and QC); awaiting owner approval before asset production. |
 | 5. AI production | Video, design, editing, export, asset QA | Canva connected. Editable carousel (6 pages, QA defects found), Reel cover (1 vertical page), and three-frame Stories drafts created. First Reel script/caption drafted. Visual QA and correction are in progress; no exported video or approved final asset yet. |
 | 6. Automation | Account integrations, permissions, workflow tests | Repository CI validation added; Instagram connector/account tests pending. |
-| 7. Analytics and growth | Scorecard, experiments, optimization loop | Framework prepared; only a starting profile screenshot is available, not a full Insights baseline. |
+| 7. Analytics and growth | Scorecard, experiments, optimization loop | Growth marketing playbook added; framework prepared, but no full Instagram Insights baseline is available yet. |
 | 8. Launch and iteration | Pilot, approval, publishing, review | Checklist prepared; publishing and launch remain subject to owner approval and account integration. |
 
 ## Owner-confirmed brand facts
@@ -28,6 +28,7 @@ Last updated: 2026-12-11 — production QA update
 - Core operating instructions, workflow, memory protocol, action log, self-check, and runbook exist.
 - Brand setup, strategy framework, pilot calendar, design QA, analytics, growth, community, integration blueprint, tool matrix, and launch checklist are documented.
 - A GitHub Actions workflow checks required project files on pushes and pull requests.
+- A growth marketing playbook now documents the discovery-to-follow conversion funnel, creative rules, measurement, controlled testing, and trust safeguards.
 - Repository directory contents were checked through GitHub.
 
 ## Not verified / not done
