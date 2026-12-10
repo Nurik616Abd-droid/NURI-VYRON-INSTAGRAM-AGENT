@@ -55,3 +55,13 @@ This log begins with recorded work in the repository. It is not a reconstructed 
 - Carousel remains a draft. An editing transaction is open with one stray-letter artifact removed from page 1; edit remains unverified and uncommitted. No changes were committed because preview approval is required.
 - Reel cover exists as editable Canva draft; not yet approved or exported.
 - No Instagram post, Story, comment or Direct message was published or sent.
+
+
+## 2026-12-11 — First content pack QA review
+- Re-read Canva carousel, Reel cover and three-frame Stories. Stories generation completed successfully.
+- Carousel text/page inspection found only 6 pages; merged-word typos include "точныеи", "цельи", and "необходимнсти"; final visible page counter reads 5/7. English decorative filler appears in the carousel template. One correction to the cover subtitle was applied in an open Canva transaction but remains unverified and uncommitted; no further edits to that page were made pending visual comparison.
+- Reel cover is a single 1080x1920 draft with the intended Russian headline and subtitle; visual preview review remains outstanding.
+- Stories is a 3-page 1080x1920 draft; text extraction is coherent; visual preview review remains outstanding.
+- Added 09_QUALITY_CONTROL/PRODUCTION_QA_FIRST_CONTENT_PACK.md with findings and boundaries.
+- First Reel script and caption remain drafts. No narration or paid video generation was started; the HeyGen faceless-explainer workflow requires owner approval of the complete spoken script before narration.
+- No Instagram content published or external messages sent.
