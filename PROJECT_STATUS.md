@@ -8,7 +8,7 @@ Last updated: 2026-12-11
 | 1. Foundation | Repository structure and project documentation | Completed (documentation) |
 | 2. Agent core | Role, workflow, memory, self-check, runbook | Completed (documentation) |
 | 3. Brand strategy | Niche, audience, positioning, voice, KPIs | Partially confirmed: AI & technology niche; Russian-speaking audience; Russian content language; account @vyron.insider. Other decisions remain TBD. |
-| 4. Content system | Formats, skills, pilot calendar, production briefs | Framework and templates prepared; brand-specific pilot plan can now be drafted around AI & technology for Russian-speaking users. |
+| 4. Content system | Formats, skills, pilot calendar, production briefs | Russian-language 14-day pilot plan drafted (4 Reels, 2 carousels, supporting Stories, measurement and QC); awaiting owner approval before asset production. |
 | 5. AI production | Video, design, editing, export, asset QA | Canva connected according to current session context; tool workflow and QA documented. No new Canva assets verified as created yet. |
 | 6. Automation | Account integrations, permissions, workflow tests | Repository CI validation added; Instagram connector/account tests pending. |
 | 7. Analytics and growth | Scorecard, experiments, optimization loop | Framework prepared; only a starting profile screenshot is available, not a full Insights baseline. |
@@ -39,7 +39,7 @@ Last updated: 2026-12-11
 - Geography, detailed audience segments, positioning differentiator, exact tone, finalized visual specifications, cadence, budget, and KPIs remain TBD.
 
 ## Critical next actions
-1. Develop a Russian-language 14-day pilot content plan for the AI & technology niche.
+1. Review and approve the Russian-language 14-day pilot content plan in 02_CONTENT/PILOT_14_DAY_PLAN_TEMPLATE.md.
 2. Confirm geography and preferred tone/positioning before locking brand rules.
 3. Build first content assets in Canva after the visual direction is approved.
 4. Connect and test Instagram analytics/publishing integration only with available permissions.
